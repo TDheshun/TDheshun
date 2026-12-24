@@ -12,7 +12,7 @@
 
 ## 🛠️ Tech stack
 
-<img height="40" alt="Tech stack: Java, Kotlin, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,ts,py&perline=4" />
+<img height="28" alt="Tech stack: Java, Kotlin, Spring, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,spring,ts,py&perline=5" />
 
 ## 📊 GitHub stats
 
