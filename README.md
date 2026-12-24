@@ -14,17 +14,6 @@
 
 <img height="40" alt="Tech stack: Java, Kotlin, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,ts,py&perline=4" />
 
-## 💻 Most used languages
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TDheshun&layout=compact&hide_border=true&card_width=495&theme=github_dark" />
-  <img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TDheshun&layout=compact&hide_border=true&card_width=495" />
-</picture>
-
-</div>
-
 ## 📊 GitHub stats
 
 <div align="center">
@@ -34,8 +23,8 @@
   <img width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TDheshun&show_icons=true&hide_border=true&card_width=495" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TDheshun&hide_border=true&theme=github-dark" />
-  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=TDheshun&hide_border=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TDheshun&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" />
+  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=TDheshun&hide_border=true&background=fffefe&stroke=e4e2e2&ring=2f80ed&fire=2f80ed&currStreakNum=434d58&sideNums=2f80ed&currStreakLabel=2f80ed&sideLabels=434d58&dates=6e7681" />
 </picture>
 
 </div>
