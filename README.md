@@ -12,7 +12,11 @@
 
 ## 🛠️ Tech stack
 
-<img height="28" alt="Tech stack: Java, Kotlin, Spring, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,spring,ts,py&perline=5" />
+<img height="28" alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;&nbsp;
+<img height="28" alt="Kotlin" title="Kotlin" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" />&nbsp;&nbsp;
+<img height="28" alt="Spring" title="Spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />&nbsp;&nbsp;
+<img height="28" alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;
+<img height="28" alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
 
 ## 📊 GitHub stats
 
