@@ -15,6 +15,12 @@ Welcome to my GitHub profile!
   <img align="center" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TDheshun&show_icons=true&hide_border=true" />
 </a>
 
+## Contribution streak
+
+<a href="https://github.com/TDheshun">
+  <img align="center" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=TDheshun&hide_border=true" />
+</a>
+
 ## Most used languages
 
 <a href="https://github.com/TDheshun">
