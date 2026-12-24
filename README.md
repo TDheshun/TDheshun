@@ -41,7 +41,7 @@
 
 <br />
 
-## 🐍 Contribution snake
+## 🐍 Contributions
 
 <div align="center">
 
