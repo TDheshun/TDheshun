@@ -1,14 +1,10 @@
-# 你好，我是 He Shun 👋
+# Hi, I'm He Shun 👋
 
-欢迎来到我的 GitHub 主页！
+Welcome to my GitHub profile!
 
-## 关于我
+## About me
 
-- 💼 就职于 Talkdesk
-- 🌱 正在学习：<!-- 填写你正在学习的内容 -->
-- 🛠️ 技术栈：Python · TypeScript · PostgreSQL · AWS · Terraform
-- 📫 联系方式：<!-- 填写你愿意公开的联系方式 -->
-
-## 编辑提示
-
-这个仓库名与 GitHub 用户名相同，其中的 `README.md` 会显示在个人主页顶部。请按需修改上面的内容，并删除这一节。
+- 💼 Working at Talkdesk
+- 🌱 Currently learning: cloud infrastructure, AI-assisted development
+- 🛠️ Tech stack: Python · TypeScript · PostgreSQL · AWS · Terraform
+- 📫 Reach me: open an issue or discussion on any of my repositories via [github.com/TDheshun](https://github.com/TDheshun)
