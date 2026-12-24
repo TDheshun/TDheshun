@@ -9,6 +9,12 @@ Welcome to my GitHub profile!
 - 🛠️ Tech stack: Python · TypeScript · PostgreSQL · AWS · Terraform
 - 📫 Reach me: open an issue or discussion on any of my repositories via [github.com/TDheshun](https://github.com/TDheshun)
 
+## GitHub stats
+
+<a href="https://github.com/TDheshun">
+  <img align="center" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TDheshun&show_icons=true&hide_border=true" />
+</a>
+
 ## Most used languages
 
 <a href="https://github.com/TDheshun">
