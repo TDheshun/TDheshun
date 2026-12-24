@@ -10,14 +10,17 @@
 - 💼 Working at **Talkdesk**
 - 📫 Reach me: open an issue or discussion on any of my repositories via [github.com/TDheshun](https://github.com/TDheshun)
 
-## 🛠️ Tech stack & most used languages
+## 🛠️ Tech stack
+
+<img height="40" alt="Tech stack: Java, Kotlin, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,ts,py&perline=4" />
+
+## 💻 Most used languages
 
 <div align="center">
 
-<img align="top" width="49%" alt="Tech stack: Java, Kotlin, TypeScript, Python" src="https://skillicons.dev/icons?i=java,kotlin,ts,py&perline=4" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TDheshun&layout=compact&hide_border=true&card_width=495&theme=github_dark" />
-  <img align="top" width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TDheshun&layout=compact&hide_border=true&card_width=495" />
+  <img width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TDheshun&layout=compact&hide_border=true&card_width=495" />
 </picture>
 
 </div>
