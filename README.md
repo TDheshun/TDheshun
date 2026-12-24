@@ -5,10 +5,14 @@
 
 </div>
 
+<br />
+
 ## 👤 About me
 
 - 💼 Working at **Talkdesk**
 - 📫 Reach me: open an issue or discussion on any of my repositories via [github.com/TDheshun](https://github.com/TDheshun)
+
+<br />
 
 ## 🛠️ Tech stack
 
@@ -17,6 +21,8 @@
 <img height="28" alt="Spring" title="Spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />&nbsp;&nbsp;
 <img height="28" alt="TypeScript" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;
 <img height="28" alt="Python" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;&nbsp;
+
+<br />
 
 ## 📊 GitHub stats
 
@@ -32,6 +38,8 @@
 </picture>
 
 </div>
+
+<br />
 
 ## 🐍 Contribution snake
 
